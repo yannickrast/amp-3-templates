@@ -28,3 +28,5 @@ AMP 3 reads templates only from Git or zip/tgz URLs, never from a local folder. 
 - Do not invent values; test with a fresh instance after every push.
 
 ## Templates
+
+- `star-wars-movie-battles-2`: STAR WARS: Movie Battles II
